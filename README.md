@@ -41,29 +41,6 @@ pruebas automatizadas e integración continua.
   <img src="https://img.shields.io/badge/USDC%20%C2%B7%20Base-2775CA?style=flat-square">
 </p>
 
-### [ScannerLab](https://github.com/Nico1091/scannerlab) · JavaScript
-
-Escáner de red local de código abierto. Descubre dispositivos y puertos en la red, mide latencia y
-velocidad, y lo presenta todo en una interfaz web propia.
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
-  <img src="https://img.shields.io/badge/Redes-3d4753?style=flat-square">
-</p>
-
-### [Tutor de Ingeniería](https://github.com/Nico1091/tutor-ingenieria-gemma) · JavaScript
-
-Tutor para estudiantes de Ingeniería de Sistemas apoyado en modelos de lenguaje **ejecutados en local**,
-con búsqueda de recursos y apoyo de accesibilidad. Presentado al **Gemma 4 Good Hackathon** de Kaggle y
-Google DeepMind, categoría *Future of Education*.
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/LM%20Studio-4b2ee8?style=flat-square">
-  <img src="https://img.shields.io/badge/Hackathon-c46210?style=flat-square&logo=kaggle&logoColor=white">
-</p>
-
 ### [Panel OpenClaw](https://github.com/Nico1091/openclaw-dashboard) · Python
 
 Extracción automática de conversaciones a una base **SQLite** y panel web que las visualiza en gráficos
@@ -75,24 +52,36 @@ interactivos, con actualización periódica.
   <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white">
 </p>
 
-### [Prácticas de Cisco](https://github.com/Nico1091/practicas-cisco-packet-tracer) · Redes
+### [Kit de blindaje de Windows](https://github.com/Nico1091/kit-blindaje-windows) · PowerShell
 
-Ocho topologías de red listas para abrir y estudiar en Packet Tracer: direccionamiento, VLAN, listas de
-control de acceso y NAT.
+Kit gratuito de seguridad y privacidad para Windows 11 en nueve capas: menos telemetría sin romper las
+actualizaciones, cortafuegos estricto, DNS local con Unbound y navegador LibreWolf por Tor. Todo con botones
+de doble clic y reversión automática a los diez minutos.
 
 <p>
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white">
-  <img src="https://img.shields.io/badge/Packet%20Tracer-005073?style=flat-square">
-  <img src="https://img.shields.io/badge/CCNA-3d4753?style=flat-square">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
+  <img src="https://img.shields.io/badge/Windows%2011-0078D4?style=flat-square&logo=windows11&logoColor=white">
+  <img src="https://img.shields.io/badge/Ciberseguridad-3d4753?style=flat-square">
 </p>
 
-### [Banco Unisimón](https://github.com/Nico1091/banco-unisimon-bd) · SQL
+### [Bot de trading en Binance](https://github.com/Nico1091/binance-trading-bot) · JavaScript
 
-Modelo conceptual, modelo lógico, script de creación e interfaz web de un sistema bancario académico.
+Bot automatizado en Node.js sobre la API de Binance (entorno de pruebas), con panel web y estrategias
+configurables.
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Modelado%20relacional-3d4753?style=flat-square">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Binance%20API-F0B90B?style=flat-square&logo=binance&logoColor=black">
+</p>
+
+### [trader-btc](https://github.com/Nico1091/trader-btc) · Python
+
+Operación en papel de Bitcoin: binarias a diez minutos en los Contratos de Evento de Binance, con registro
+de cada decisión y un agente de futuros.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Bitcoin-F7931A?style=flat-square&logo=bitcoin&logoColor=white">
 </p>
 
 ---
