@@ -14,8 +14,8 @@
 
 ---
 
-Programo en **Python, JavaScript y Java**, diseño y consulto **bases de datos relacionales**, y construyo
-**servicios web que integran modelos de lenguaje**. También trabajo **redes**: direccionamiento, VLAN, listas
+Programo en **Python, JavaScript y Java**, entreno **redes neuronales con PyTorch**, diseño y consulto
+**bases de datos relacionales** y construyo **servicios web que integran modelos de lenguaje**. También trabajo **redes**: direccionamiento, VLAN, listas
 de control de acceso y NAT sobre Cisco Packet Tracer.
 
 Administro desde noviembre de 2024 una tienda en línea propia, [POSTVENTAL](https://postvental.com.co), de
@@ -26,7 +26,30 @@ automatizada con un modelo de lenguaje, además del dominio, el alojamiento y la
 
 ---
 
-## Proyectos
+## Proyecto principal
+
+### [Modelo de comportamiento de BTC/USD](https://github.com/Nico1091/modelo-comportamiento-btc) · PyTorch
+
+Un **modelo fundacional pequeño** que aprende cómo se mueve el Bitcoin, sin pronosticar: resume cada ventana del
+mercado en un código de 64 números y la vuelve a dibujar. Está entrenado **solo con CPU**.
+- Datos: más de **1.000 millones** de BTC/USD verificados con SHA-256, en 5 escalas (de 100 ms a 1 día), más el
+  libro de órdenes y las posiciones de futuros.
+- **104 redes** de 26 familias compiten contra el PCA. La mejor lo supera por **13 puntos** en un año que nunca vio.
+- Un Transformer de **224 M de parámetros** que hereda *Chronos-Bolt* de Amazon y lo afina con **LoRA**, con una
+  **mezcla de 384 expertos** y **destilación** hacia un modelo de ~5 M.
+- Se empaqueta como un modelo de IA publicado (safetensors, config, ficha) y queda abierto a seguir entrenando.
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
+  <img src="https://img.shields.io/badge/Mixture%20of%20Experts-3d4753?style=flat-square">
+  <img src="https://img.shields.io/badge/LoRA-3d4753?style=flat-square">
+  <img src="https://img.shields.io/badge/Series%20de%20tiempo-2f6f4e?style=flat-square">
+</p>
+
+---
+
+## Otros proyectos
 
 ### [agent-data-toolkit](https://github.com/Nico1091/agent-data-toolkit) · Python
 
@@ -94,6 +117,7 @@ de cada decisión y un agente de futuros.
 | **Bases de datos** | MySQL · PostgreSQL · SQLite · Modelado relacional y normalización |
 | **Redes** | TCP/IP y modelo OSI · Subredes · VLAN · Listas de control de acceso · NAT · Cisco Packet Tracer |
 | **Entorno** | Git y GitHub · Visual Studio Code · Docker · Linux |
+| **Aprendizaje automático** | PyTorch · Transformers · LoRA · Mezcla de expertos · Destilación · Aprendizaje autosupervisado · Series de tiempo |
 | **Modelos de lenguaje** | Consumo de APIs · Asistentes conectados a bases de datos · Ejecución en local |
 | **Idiomas** | Español (lengua materna) · Inglés (A2) |
 
