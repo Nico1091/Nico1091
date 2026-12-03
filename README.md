@@ -64,17 +64,6 @@ pruebas automatizadas e integración continua.
   <img src="https://img.shields.io/badge/USDC%20%C2%B7%20Base-2775CA?style=flat-square">
 </p>
 
-### [Panel OpenClaw](https://github.com/Nico1091/openclaw-dashboard) · Python
-
-Extracción automática de conversaciones a una base **SQLite** y panel web que las visualiza en gráficos
-interactivos, con actualización periódica.
-
-<p>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white">
-</p>
-
 ### [Kit de blindaje de Windows](https://github.com/Nico1091/kit-blindaje-windows) · PowerShell
 
 Kit gratuito de seguridad y privacidad para Windows 11 en nueve capas: menos telemetría sin romper las
@@ -85,26 +74,6 @@ de doble clic y reversión automática a los diez minutos.
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
   <img src="https://img.shields.io/badge/Windows%2011-0078D4?style=flat-square&logo=windows11&logoColor=white">
   <img src="https://img.shields.io/badge/Ciberseguridad-3d4753?style=flat-square">
-</p>
-
-### [Bot de trading en Binance](https://github.com/Nico1091/binance-trading-bot) · JavaScript
-
-Bot automatizado en Node.js sobre la API de Binance (entorno de pruebas), con panel web y estrategias
-configurables.
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Binance%20API-F0B90B?style=flat-square&logo=binance&logoColor=black">
-</p>
-
-### [trader-btc](https://github.com/Nico1091/trader-btc) · Python
-
-Operación en papel de Bitcoin: binarias a diez minutos en los Contratos de Evento de Binance, con registro
-de cada decisión y un agente de futuros.
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Bitcoin-F7931A?style=flat-square&logo=bitcoin&logoColor=white">
 </p>
 
 ---
